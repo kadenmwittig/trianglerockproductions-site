@@ -137,10 +137,10 @@
     </a>
 
     <a class="work-item" href="project-bridges.html">
-      <img src="images/thumb-bridges.jpg" alt="Bridges Auction Co." />
+      <img src="images/thumb-bridges.jpg" alt="Bridges Auction &amp; Sales Co." />
       <div class="work-info">
         <p class="work-cat">Event Video</p>
-        <p class="work-title">Bridges Auction Co.</p>
+        <p class="work-title">Bridges Auction &amp; Sales Co.</p>
         <p class="work-meta">2026</p>
       </div>
     </a>
@@ -155,7 +155,7 @@
     </a>
 
     <a class="work-item" href="project-moore.html">
-      <img src="images/thumb-moore.jpg" alt="Moore Animal Shelter" />
+      <img src="images/thumb-moore.jpg" alt="Moore Animal Shelter and Adoption Center" />
       <div class="work-info">
         <p class="work-cat">Commercial</p>
         <p class="work-title">Moore Animal Shelter and Adoption Center</p>
@@ -187,11 +187,20 @@
       </div>
     </a>
 
+    <a class="work-item" href="project-naturalization-stories.html">
+      <img src="images/thumb-naturalization-stories.jpg" alt="Naturalization Stories Oral History Project" />
+      <div class="work-info">
+        <p class="work-cat">Oral History Series</p>
+        <p class="work-title">Naturalization Stories Oral History Project</p>
+        <p class="work-meta">2026</p>
+      </div>
+    </a>
+
     <a class="work-item" href="project-emt.html">
-      <img src="images/thumb-emt.jpg" alt="Oklahoma EMT Documentary" />
+      <img src="images/thumb-emt.jpg" alt="The Best Part of Someone's Worst Day" />
       <div class="work-info">
         <p class="work-cat">Short Documentary</p>
-        <p class="work-title">Oklahoma EMT Documentary</p>
+        <p class="work-title">The Best Part of Someone's Worst Day</p>
         <p class="work-meta">2025</p>
       </div>
     </a>
@@ -309,6 +318,13 @@
       alert('Something went wrong. Please email us at trianglerockproductions@gmail.com');
     }
   });
+
+  // Preselect project type from ?type= (used by project-page CTAs)
+  (function () {
+    var t = new URLSearchParams(location.search).get('type');
+    var sel = document.getElementById('project');
+    if (t && sel) sel.value = t;
+  })();
   </script>
 
   <!-- FOOTER -->
